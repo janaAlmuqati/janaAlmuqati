@@ -12,13 +12,14 @@ I enjoy turning messy data into clear answers: cleaning and preprocessing datase
 | [Social Media Addiction Analysis](https://github.com/janaAlmuqati/social-media-addiction-analysis) | Full preprocessing pipeline, feature engineering, RFE, and PCA (86.9% variance retained) on 705 students | Python, Pandas, Scikit-learn |
 | [Restaurant Chain Data Warehouse](https://github.com/janaAlmuqati/restaurant-data-warehouse) | Star schema integrating 3 heterogeneous sources, with SQL create & load scripts | MySQL, Dimensional Modeling, ETL |
 | [Früttö Web Analytics](https://github.com/janaAlmuqati/fruttoo-web-analytics) | GA4 tracking and KPI analysis of an e-commerce site (31.2% conversion rate) | Google Analytics 4, Flask |
+| [Saudi Used Cars Dashboard](https://github.com/janaAlmuqati/saudi-used-cars-tableau-dashboard) | Interactive Tableau dashboard with 5 coordinated views on 7,894 used-car listings | Tableau, Python |
 
 ## 🛠️ Skills
 
 - **Programming:** Python, SQL
 - **Data Analysis:** Pandas, NumPy, EDA, Data Cleaning, Feature Engineering, PCA
 - **Machine Learning:** Scikit-learn, Logistic Regression, Decision Trees, Random Forest
-- **Visualization & BI:** Power BI, Matplotlib, Seaborn, Google Analytics 4
+- **Visualization & BI:** Tableau, Power BI, Matplotlib, Seaborn, Google Analytics 4
 - **Databases:** MySQL, Data Warehousing, Dimensional Modeling, ETL
 
 ## 🏆 Highlights
